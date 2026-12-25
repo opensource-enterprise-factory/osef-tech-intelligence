@@ -465,3 +465,42 @@ Date d'inventaire : 21 décembre 2026. **Consolidation documentaire, PR à relir
 2. Achever le contrôle exhaustif par pagination des issues, fichiers non datés et branches de veille ; qualifier les correspondances inter-dépôts par clé d'événement et non par titre seul.
 3. Retrouver les originaux COMP-20261215-03 à 12 et éditions historiques non confirmées ; publier uniquement après vérification et déduplication.
 4. Mettre à jour ce registre à chaque nouvelle veille, sans inventer les statuts. 
+
+
+## Actualisation du 25 décembre 2026 — reprise du registre
+
+Les PR #478 (Tech Intelligence) et #2 (Digital Twin) étaient ouvertes et non fusionnées lors de la reprise. Les documents suivants enrichissent leurs branches de travail sans réécriture des fiches précédentes.
+
+### Six fiches WATCH du 22 décembre
+
+- [Édition Open Source d’entreprise du 22/12](../global-open-source/2026/2026-12-22-enterprise-watch.md) : Vaultwarden 1.38.0, Semaphore UI (bfc3bd1b), Open5GS (b22cfa34, 76ed0be1, b9717ee9). Le signal Vaultwarden complète une analyse de décision existante dans le dépôt privé Digital Workplace ; aucune nouvelle étude comparative ni nouveau Lab n'est ouvert. Les liens internes du dépôt privé ne sont pas reproduits.
+- [DT-WATCH-20261222-01](https://github.com/opensource-enterprise-factory/osef-digital-twin-simulation-engineering/blob/watch/consolidation-20261221/technology-watch/2026/12/DT-WATCH-20261222-01.md) — Batfish (ab7dd5b1), DT-LAB-003.
+- [DT-WATCH-20261222-02](https://github.com/opensource-enterprise-factory/osef-digital-twin-simulation-engineering/blob/watch/consolidation-20261221/technology-watch/2026/12/DT-WATCH-20261222-02.md) — Eclipse Kura (0a294774), DT-LAB-002.
+- [DT-WATCH-20261222-03](https://github.com/opensource-enterprise-factory/osef-digital-twin-simulation-engineering/blob/watch/consolidation-20261221/technology-watch/2026/12/DT-WATCH-20261222-03.md) — Kafka KAFKA-21049 (4f214d37), DT-LAB-008.
+
+Les six fiches ont été relues après écriture (quatre fichiers, comparaison exacte du contenu adapté). Relecture du 25/12 : la release Vaultwarden, les sept commits amont et les six fichiers LICENSE correspondant aux six fiches ont été consultés. Prix, versions stables contenant les commits, dépendances et résultats de recette restent à qualifier. Les notes de l'édition originale ont été conservées en dehors des références privées et des mentions historiques de publication adaptées. Total cumulé des fiches importées dans les deux PR : 24 (12 entreprise et 12 Digital Twin), non fusionnées.
+
+### Fintech, Finance, Banking & Monétique — quatre références déjà publiées
+
+- [#146](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/146) — [WATCH][FIN-20261223-01] Mojaloop 21.0.8 — intégrité des conversions FX et délais — ISSUE existante, non recopiée.
+- [#147](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/147) — [WATCH][FIN-20261223-02] Hyperswitch v1.132.1 — proxy et chiffrement des connecteurs — ISSUE existante, non recopiée.
+- [#148](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/148) — [WATCH][FIN-20261224-01] Formance Ledger RC.7 — compatibilité et migration — ISSUE existante, non recopiée.
+- [#149](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/149) — [WATCH][FIN-20261224-02] Apache Fineract — QueryDSL, résultats SQL et cohérence du cache — ISSUE existante, non recopiée.
+
+Le registre initial recensait 159 issues ; ces quatre références additionnelles portent le total documentaire à 163 issues recensées, et non 163 événements uniques.
+
+### Audit paginé des issues publiques
+
+Les 20 pages de 50 éléments maximum ont été parcourues en date du 25/12. Chaque dépôt se termine par une page de moins de 50 éléments ; 790 URL distinctes au total, y compris 91 PR et 699 issues. Le rapprochement des titres WATCH/VEILLE/FIN/BIZ/COMP datés a ajouté les quatre références ci-dessus. Les résultats ne garantissent pas l'identification de signaux dont le titre est atypique, ni l'exhaustivité des fichiers sur toutes les branches.
+
+| Dépôt | Pages | Issues | PR |
+|---|---:|---:|---:|
+| osef-tech-intelligence | 10 | 465 | 13 |
+| osef-open-source-payment-banking-labs | 3 | 114 | 35 |
+| osef-compliance-engineering | 2 | 66 | 16 |
+| osef-ai-engineering | 2 | 46 | 14 |
+| osef-digital-investigation-engineering | 1 | 8 | 8 |
+| osef-circular-electronics-engineering | 1 | 0 | 3 |
+| osef-digital-twin-simulation-engineering | 1 | 0 | 2 |
+
+COMP-20261215-03 à 12 : aucune issue correspondante n'a été identifiée lors de cet inventaire public et aucune fiche source n'a été retrouvée par recherche de titre dans les fichiers sauvegardés. Ne pas fabriquer de contenu manquant. Inventaire des branches historiques et dépôts privés à traiter séparément. Aucun prix, SLA, Lab, Meetup ou SKU modifié, aucune fusion.
