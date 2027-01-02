@@ -41,6 +41,12 @@ Six familles : F01 Infrastructure (01–05), F02 Intelligence et confiance (06�
 | GOSTL-29 | Media & Gaming | Blender, Godot, FFmpeg | 3D, vidéo, jeux | https://aswf.io/ | 2029–2030 |
 | GOSTL-30 | Quantum & Advanced Science | Qiskit, Cirq, GROMACS | Simulation, calcul scientifique | https://qiskit.org/ | 2029–2030 |
 
+### WP02 — Décomposition technologique / Technology taxonomy (proposition)
+
+[Taxonomie détaillée v0.2.0-proposal](taxonomy/README.md) · [Catalogue](taxonomy/CATALOGUE.md) · [CSV branches](taxonomy/BRANCHES.csv) · [CSV sous-domaines](taxonomy/SUBDOMAINS.csv) · [Références](taxonomy/SOURCES.md) · [Compétences](taxonomy/SKILL-FAMILIES.md).
+
+30 branches préservées, 150 sous-domaines proposés, règles de classement et 32 références primaires ciblées. Aucun inventaire exhaustif, licence vérifiée, niveau Q, produit ni certification n'est déduit. WP02 [#499](https://github.com/opensource-enterprise-factory/osef-tech-intelligence/issues/499) soumis à revue; WP03–WP12 restent distincts.
+
 ## Gouvernance
 
 PR-only, NAWA, revue technique et métier distinctes. Révision trimestrielle proposée. Toute entrée possède un ID, une source primaire datée, un statut et un historique. Les branches sont des catégories, pas des équipes constituées. Préserver les Labs, Meetups et offres existants en les reliant par URL et ID après audit.
