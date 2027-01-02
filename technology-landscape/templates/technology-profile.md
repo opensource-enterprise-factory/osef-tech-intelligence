@@ -2,7 +2,9 @@
 
 Statut initial : candidat. Aucun champ inconnu ne doit être inventé.
 
-- ID technologie / ID branche / famille / domaines secondaires :
+- ID technologie canonique / ID branche principale / famille / domaines secondaires :
+- Sous-domaine principal GOSTL-NN.MM (si connu, proposé; voir [taxonomie WP02](../taxonomy/README.md)) / sous-domaines secondaires justifiés / motif de classement :
+- Références de standards/cadres GOSTL-REF (si pertinentes; édition et portée à vérifier séparément WP05) :
 - Nom, description, problème métier, secteur et zone :
 - Dépôt upstream, documentation officielle, fondation, date de vérification :
 - Version, tag, SHA, édition, licence SPDX et lien vers LICENSE :
