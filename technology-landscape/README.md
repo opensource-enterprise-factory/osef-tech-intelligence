@@ -47,6 +47,12 @@ Six familles : F01 Infrastructure (01–05), F02 Intelligence et confiance (06�
 
 30 branches préservées, 150 sous-domaines proposés, règles de classement et 32 références primaires ciblées. Aucun inventaire exhaustif, licence vérifiée, niveau Q, produit ni certification n'est déduit. WP02 [#499](https://github.com/opensource-enterprise-factory/osef-tech-intelligence/issues/499) soumis à revue; WP03–WP12 restent distincts.
 
+### WP03 — Cartographie mondiale des écosystèmes / Global ecosystem mapping (proposition)
+
+[Dossier WP03](ecosystems/README.md) · [Catalogue](ecosystems/CATALOGUE.md) · [Matrice 30 branches](ecosystems/BRANCH-MATRIX.md) · [Registre CSV](ecosystems/REGISTRY.csv) · [Sources CSV](ecosystems/SOURCES.csv) · [Opportunités](ecosystems/ENGAGEMENT.md) · [University](ecosystems/UNIVERSITY.md) · [Revue](ecosystems/REVIEW.md).
+
+80 nœuds, 107 associations documentaires proposées, 116 URL officielles distinctes; aucun accord, adhésion ou engagement externe. WP03 [#500](https://github.com/opensource-enterprise-factory/osef-tech-intelligence/issues/500) soumis à revue; la taxonomie WP02 reste inchangée.
+
 ## Gouvernance
 
 PR-only, NAWA, revue technique et métier distinctes. Révision trimestrielle proposée. Toute entrée possède un ID, une source primaire datée, un statut et un historique. Les branches sont des catégories, pas des équipes constituées. Préserver les Labs, Meetups et offres existants en les reliant par URL et ID après audit.
