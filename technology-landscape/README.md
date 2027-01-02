@@ -45,6 +45,15 @@ Six familles : F01 Infrastructure (01–05), F02 Intelligence et confiance (06�
 
 PR-only, NAWA, revue technique et métier distinctes. Révision trimestrielle proposée. Toute entrée possède un ID, une source primaire datée, un statut et un historique. Les branches sont des catégories, pas des équipes constituées. Préserver les Labs, Meetups et offres existants en les reliant par URL et ID après audit.
 
+### WP01 — Charte stratégique / Strategic charter (projet / draft)
+
+- [Charte FR](governance/CHARTER.fr.md) · [Charter EN](governance/CHARTER.en.md) — mandat, gouvernance, NAWA, qualification, contribution, confidentialité et interfaces OGEF/University.
+- [Gouvernance des 30 branches et RACI / Branch governance and RACI](governance/BRANCH-GOVERNANCE.md) — fonctions proposées, non pourvues.
+- [Processus et modèles / Decisions and contribution playbook](governance/DECISION-PLAYBOOK.md) · [Dossier de revue / Review dossier](governance/REVIEW.md).
+- [Matrice documentaire](PORTFOLIO-MATRIX.md) · [Registre WP01–WP12](WORK-PACKAGES.md) · [WP01 #498](https://github.com/opensource-enterprise-factory/osef-tech-intelligence/issues/498).
+
+Aucune nomination, délégation ni adoption. Revue humaine et décision d'adoption distinctes de la fusion documentaire. / No appointments, delegation or adoption.
+
 ## Qualification
 
 Distinguer logiciel OSI, matériel ouvert, standard ouvert, données ouvertes, modèles à poids ouverts et source-available. Vérifier licence SPDX par composant et édition, version/SHA, maintenance, vulnérabilités, gouvernance, dépendances, coûts complets, portabilité, compétences, conformité locale et preuve reproductible. Références de méthode à consulter : https://opensource.org/osd ; https://spdx.org/ ; https://www.oshwa.org/ ; https://digitalpublicgoods.net/ .
