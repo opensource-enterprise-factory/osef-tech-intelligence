@@ -7,6 +7,7 @@ Statut initial : candidat. Aucun champ inconnu ne doit être inventé.
 - Références de standards/cadres GOSTL-REF (si pertinentes; édition et portée à vérifier séparément WP05) :
 - Nom, description, problème métier, secteur et zone :
 - Dépôt upstream, documentation officielle, fondation, date de vérification :
+- Écosystèmes GOSTL-ECO et preuves GOSTL-ESRC ([WP03](../ecosystems/README.md), si pertinents; rôle documenté, sans présumer d'affiliation) :
 - Version, tag, SHA, édition, licence SPDX et lien vers LICENSE :
 - Type : logiciel / matériel / standard / données / modèle / source-available :
 - Gouvernance, mainteneurs, activité, politique de sécurité, dépendances, SBOM :
